@@ -1,0 +1,9 @@
+venv*/
+__pycache__/
+teile/
+getrennt/
+em/
+*.mp4
+*.wav
+*.mp3
+probe*.png
